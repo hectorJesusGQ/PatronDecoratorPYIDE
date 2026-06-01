@@ -1,0 +1,16 @@
+[
+  {
+    "Id": "tarea-01",
+    "Course": "Python Basico",
+    "Title": "Hola Mundo",
+    "Description": "Crear un script que imprima un saludo personalizado.",
+    "DueDate": "2026-06-01"
+  },
+  {
+    "Id": "tarea-02",
+    "Course": "Python Basico",
+    "Title": "Suma de numeros",
+    "Description": "Solicitar dos numeros y mostrar la suma.",
+    "DueDate": "2026-06-08"
+  }
+]
